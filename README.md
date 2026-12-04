@@ -1,6 +1,6 @@
 # Diabetes Risk Screening & Diet Recommendation App
 
-**Live demo:** [YOUR-STREAMLIT-LINK] 
+ https://diabetes-risk-diet-recommender-2yh2s8dds8g4g6frvxhjmb.streamlit.app/
 
 ## Overview
 This project analyses 1,000 health records (age, BMI, blood sugar, cholesterol, activity level and goal) to find which factors separate different diet groups, using statistical hypothesis testing. It also includes a Streamlit web app that screens diabetes risk and recommends a personalised diet.
