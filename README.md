@@ -19,7 +19,7 @@ This project analyses 1,000 health records (age, BMI, blood sugar, cholesterol, 
 
 | App: input form | App: result page |
 |---|---|
-| ![Input form](images/app_form.png) | ![Result](images/app_result.png) |
+| ![Input form](input form.png) | ![Result](result.png) |
 
 | Correlation matrix | Mean values by diet |
 |---|---|
