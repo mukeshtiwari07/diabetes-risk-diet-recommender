@@ -1,5 +1,9 @@
 # Diabetes Risk Screening & Diet Recommendation App
 
+
+## Live Demo
+https://diabetes-risk-diet-recommender-2yh2s8dds8g4g6frvxhjmb.streamlit.app/
+
 ## Overview
 This project analyses 1,000 health records (age, gender, height, weight, BMI, activity level, blood sugar, cholesterol and goal) to find which factors separate five diet groups, using statistical hypothesis testing and machine learning. It also includes a Streamlit web app that screens diabetes risk and recommends a personalised diet.
 
@@ -20,7 +24,7 @@ This project analyses 1,000 health records (age, gender, height, weight, BMI, ac
 
 | App: input form | App: result page |
 |---|---|
-| ![Input form](images/app_form.png) | ![Result](images/app_result.png) |
+| ![Input form](images/inputform.png) | ![Result](images/result.png) |
 
 | Correlation matrix | Mean values by diet |
 |---|---|
